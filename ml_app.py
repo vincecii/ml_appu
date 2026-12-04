@@ -6,7 +6,7 @@ from sklearn.metrics import classification_report
 
 MODEL_PATH = Path(__file__).parent / "random_forest_tuned_model.pkl"
 
-st.set_page_config(page_title="Ransomware Detector", page_icon="🛡️", layout="wide")
+st.set_page_config(page_title="Ransomware Detector", page_icon="===", layout="wide")
 
 
 @st.cache_resource(show_spinner="Loading model...")
@@ -17,7 +17,7 @@ def load_model():
 model = load_model()
 FEATURES = list(model.feature_names_in_)  # the 28 columns the pipeline was trained on
 
-st.title("🛡️ Ransomware vs. Goodware Event Classifier")
+st.title("=== Ransomware vs. Goodware Event Classifier")
 st.caption(
     "Tuned Random Forest trained on the SILRAD dataset. "
     "Input rows must already be fastText-encoded, exactly like the training CSV."
